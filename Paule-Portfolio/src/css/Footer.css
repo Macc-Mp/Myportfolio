@@ -490,3 +490,66 @@
         flex-basis: auto;
     }
 }
+
+/* 10. Light theme */
+html[data-theme='light'] .contact {
+    color: #15171c;
+}
+
+html[data-theme='light'] .contact-container {
+    background: rgba(255, 255, 255, 0.78);
+    border-color: rgba(0, 0, 0, 0.1);
+    box-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.08),
+        0 12px 40px rgba(8, 145, 178, 0.06),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+html[data-theme='light'] .contact-container:hover {
+    box-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.1),
+        0 16px 48px rgba(8, 145, 178, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+html[data-theme='light'] .contact-left {
+    border-right-color: rgba(0, 0, 0, 0.1);
+}
+
+html[data-theme='light'] .contact.compact {
+    border-top-color: rgba(0, 0, 0, 0.1);
+}
+
+html[data-theme='light'] .contact.compact .contact-left {
+    border-right-color: rgba(0, 0, 0, 0.1);
+    border-bottom-color: rgba(0, 0, 0, 0.1);
+}
+
+html[data-theme='light'] .image-scanner {
+    border-color: rgba(0, 0, 0, 0.12);
+}
+
+html[data-theme='light'] .id-tag {
+    color: #4b5563;
+}
+
+html[data-theme='light'] .channel-label {
+    color: #6b7280;
+}
+
+html[data-theme='light'] .media-link:hover {
+    background: rgba(0, 0, 0, 0.04);
+}
+
+html[data-theme='light'] .media-link img {
+    filter: none;
+}
+
+html[data-theme='light'] .aLink {
+    color: #15171c !important;
+}
+
+html[data-theme='light'] .media-link:hover .aLink {
+    color: #9a6a00 !important;
+    text-shadow: none;
+}

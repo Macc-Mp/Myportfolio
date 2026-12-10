@@ -178,3 +178,22 @@
 .marquee-container:hover .marquee-content {
     animation-play-state: paused;
 }
+
+/* 4. Light theme */
+html[data-theme='light'] .skills-header {
+    color: #15171c;
+}
+
+html[data-theme='light'] .skill-card {
+    border-color: rgba(0, 0, 0, 0.1);
+}
+
+html[data-theme='light'] .skill-card:hover {
+    background: rgba(8, 145, 178, 0.08);
+    border-color: rgba(8, 145, 178, 0.5);
+    box-shadow: 0 15px 30px rgba(8, 145, 178, 0.18);
+}
+
+html[data-theme='light'] .skill-card span {
+    color: #15171c;
+}
