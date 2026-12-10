@@ -327,3 +327,26 @@
     0%, 100% { transform: translate(var(--tw-translate-x), var(--tw-translate-y)); }
     50% { transform: translate(calc(var(--tw-translate-x) + 5px), calc(var(--tw-translate-y) - 5px)); }
 }
+
+/* Light theme */
+html[data-theme='light'] .node-card {
+    border-color: rgba(0, 0, 0, 0.08);
+}
+
+html[data-theme='light'] .node-card:hover {
+    background: rgba(8, 145, 178, 0.06);
+    border-color: #0891b2;
+    box-shadow: 0 10px 30px -10px rgba(8, 145, 178, 0.4);
+}
+
+html[data-theme='light'] .node-status {
+    color: rgba(21, 23, 28, 0.5);
+}
+
+html[data-theme='light'] .node-title {
+    color: #15171c;
+}
+
+html[data-theme='light'] .orbit-node {
+    background: rgba(0, 0, 0, 0.25);
+}

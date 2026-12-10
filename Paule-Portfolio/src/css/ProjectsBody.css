@@ -886,3 +886,133 @@
         display: none;
     }
 }
+
+/* --- Light theme --- */
+html[data-theme='light'] .projects h2 {
+    background: linear-gradient(135deg, #0f172a 0%, #0369a1 50%, #0891b2 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+html[data-theme='light'] .project-card {
+    background: rgba(255, 255, 255, 0.82);
+    border-color: rgba(0, 0, 0, 0.08);
+    box-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.08),
+        0 8px 32px rgba(8, 145, 178, 0.06);
+}
+
+html[data-theme='light'] .project-card:hover {
+    box-shadow:
+        0 4px 12px rgba(0, 0, 0, 0.1),
+        0 8px 28px rgba(8, 145, 178, 0.16),
+        0 0 40px rgba(8, 145, 178, 0.06);
+    border-color: rgba(8, 145, 178, 0.25);
+}
+
+html[data-theme='light'] .image-container {
+    background: rgba(0, 0, 0, 0.03);
+    border-color: rgba(0, 0, 0, 0.08);
+}
+
+html[data-theme='light'] .project-card:hover .image-container::after {
+    background: linear-gradient(
+        180deg,
+        transparent 50%,
+        rgba(255, 255, 255, 0.5) 100%
+    );
+}
+
+html[data-theme='light'] .tech-stack-row {
+    background: rgba(0, 0, 0, 0.02);
+    border-bottom-color: rgba(0, 0, 0, 0.06);
+}
+
+html[data-theme='light'] .project-title {
+    background: linear-gradient(135deg, #0f172a 0%, #0369a1 40%, #0891b2 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 2px 4px rgba(8, 145, 178, 0.25));
+}
+
+html[data-theme='light'] .project-description {
+    color: #3a3f47;
+}
+
+html[data-theme='light'] .external-link-icon {
+    border-color: #15171c;
+}
+
+html[data-theme='light'] .external-link-icon::before {
+    border-color: #15171c;
+}
+
+html[data-theme='light'] .external-link-icon::after {
+    background-color: #15171c;
+}
+
+/* Light theme: project detail overlay */
+html[data-theme='light'] .project-overlay::before {
+    background: radial-gradient(
+        circle at 50% 45%,
+        rgba(238, 241, 247, 0.55) 0%,
+        rgba(15, 23, 42, 0.55) 72%
+    );
+}
+
+html[data-theme='light'] .project-overlay-card {
+    background: linear-gradient(150deg, #ffffff 0%, #eef2f9 100%);
+    border-color: rgba(8, 145, 178, 0.4);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.9),
+        0 24px 80px rgba(15, 23, 42, 0.28),
+        0 0 60px rgba(8, 145, 178, 0.12);
+}
+
+html[data-theme='light'] .project-overlay-media {
+    background: #e5e9f0;
+}
+
+html[data-theme='light'] .project-overlay-media::after {
+    background: linear-gradient(90deg, transparent 55%, rgba(255, 255, 255, 0.95) 100%);
+}
+
+html[data-theme='light'] .project-overlay-index {
+    background: rgba(255, 255, 255, 0.8);
+    color: #0369a1;
+}
+
+html[data-theme='light'] .project-overlay-meta {
+    color: rgba(15, 23, 42, 0.55);
+}
+
+html[data-theme='light'] .project-overlay-tag {
+    color: #0369a1;
+}
+
+html[data-theme='light'] .project-overlay-title {
+    color: #0f172a;
+    text-shadow: 2px 2px 0 rgba(8, 145, 178, 0.25);
+}
+
+html[data-theme='light'] .project-overlay-description {
+    color: rgba(21, 23, 28, 0.8);
+}
+
+html[data-theme='light'] .project-overlay-links {
+    color: #0369a1;
+}
+
+html[data-theme='light'] .project-overlay-link:hover,
+html[data-theme='light'] .project-overlay-link:focus-visible {
+    border-bottom-color: #0369a1;
+    color: #0f172a;
+}
+
+@media (max-width: 720px) {
+    html[data-theme='light'] .project-overlay-media::after {
+        background: linear-gradient(180deg, transparent 55%, rgba(255, 255, 255, 0.95) 100%);
+    }
+}

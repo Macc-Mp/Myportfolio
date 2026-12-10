@@ -281,3 +281,25 @@
         font-size: 0.58rem;
     }
 }
+
+/* 9. Light theme */
+html[data-theme='light'] .edu-date {
+    color: #4b5563;
+    border-left-color: rgba(0, 0, 0, 0.15);
+}
+
+html[data-theme='light'] .quest-node.active .quest-status {
+    text-shadow: none;
+}
+
+html[data-theme='light'] .edu-title {
+    color: #15171c;
+}
+
+html[data-theme='light'] .quest-node.active .edu-title {
+    color: #0f1115;
+}
+
+html[data-theme='light'] .quest-node:hover .edu-title {
+    color: #0891b2;
+}

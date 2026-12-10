@@ -167,3 +167,54 @@
         font-size: 0.78rem;
     }
 }
+
+/* --- Light theme --- */
+html[data-theme='light'] .experience-title {
+    color: #0891b2;
+}
+
+html[data-theme='light'] .experience-count {
+    color: #0891b2;
+    border-color: rgba(8, 145, 178, 0.4);
+    background: rgba(8, 145, 178, 0.08);
+}
+
+html[data-theme='light'] .work-badge {
+    background: rgba(255, 255, 255, 0.85);
+    border-color: rgba(8, 145, 178, 0.3);
+    border-left-color: #0891b2;
+}
+
+html[data-theme='light'] .work-badge:hover {
+    border-color: rgba(8, 145, 178, 0.55);
+    box-shadow:
+        0 8px 22px rgba(8, 145, 178, 0.15),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+html[data-theme='light'] .work-badge-icon {
+    background: rgba(0, 0, 0, 0.04);
+    border-color: rgba(8, 145, 178, 0.35);
+}
+
+html[data-theme='light'] .work-badge-period {
+    color: rgba(21, 23, 28, 0.55);
+}
+
+html[data-theme='light'] .work-badge-role {
+    color: #15171c;
+}
+
+html[data-theme='light'] .work-badge-company {
+    color: #0891b2;
+}
+
+html[data-theme='light'] .work-badge-tag {
+    color: rgba(21, 23, 28, 0.75);
+    border-color: rgba(0, 0, 0, 0.18);
+    background: rgba(0, 0, 0, 0.04);
+}
+
+html[data-theme='light'] .work-badge-status {
+    color: #0a7f4f;
+}
