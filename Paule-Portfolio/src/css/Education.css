@@ -3,7 +3,7 @@
     padding: 40px 20px 34px;
     display: flex;
     justify-content: center;
-    font-family: 'Fira Code', monospace;
+    font-family: var(--font-formal);
 }
 
 .edu-mission-container {
@@ -149,7 +149,7 @@
     justify-content: center;
     gap: 12px;
     font-size: 0.6rem;
-    font-family: monospace;
+    font-family: var(--font-formal);
 }
 
 .quest-id {

@@ -101,7 +101,7 @@
 .menu li a, .nav-logo .title {
     color: var(--smoke);
     text-decoration: none;
-    font-family: "Bitcount Grid Single", system-ui;
+    font-family: var(--font-formal);
     transition: color 0.3s cubic-bezier(0.22, 1, 0.36, 1),
                 text-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1);
     position: relative;
@@ -123,7 +123,7 @@
 }
 
 .nav-logo .title {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--font-formal);
     color: var(--white-plain);
 }
 
