@@ -16,7 +16,7 @@ import ScrollProgress from './components/ScrollProgress'
 // default ErrorBoundary never flashes an "Unexpected Application Error".
 function RouteErrorBoundary() {
   return (
-    <div style={{ color: '#e7ebff', textAlign: 'center', padding: '4rem 1.5rem', fontFamily: 'sans-serif' }}>
+    <div style={{ color: '#e7ebff', textAlign: 'center', padding: '4rem 1.5rem', fontFamily: 'var(--font-formal)' }}>
       <h2>Something went wrong.</h2>
       <p>
         <a href="/" style={{ color: '#00d4ff' }}>Go back to the site</a>

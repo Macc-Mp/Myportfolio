@@ -1,6 +1,6 @@
 .participation-page {
     margin: 0;
-    font-family: 'Manrope', sans-serif;
+    font-family: var(--font-formal);
     background: #000000;
     color: #fff;
     padding: 24px 0;
